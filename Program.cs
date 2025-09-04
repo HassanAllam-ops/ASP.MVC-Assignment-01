@@ -31,6 +31,16 @@ namespace ASP.MVC_Assignment_01
             */
             #endregion
 
+            #region HTTP Protocol
+            /*
+                 1 - HTTP is a protocol used for communication between client and server.
+                 2 - There are two types of HTTP protocols
+                     2.1 - HTTP/1.1
+                     2.2 - HTTP/2
+                 3 - HTTPS is a secure version of HTTP.
+             */
+            #endregion
+
             #endregion
 
         }

@@ -18,6 +18,19 @@ namespace ASP.MVC_Assignment_01
              */
             #endregion
 
+            #region ASP.Net , Blazor
+            /*
+             1 - ASP.Net
+                 1.1 ASP.NET Core Web App (Model-View-Controller)
+                 1.2 ASP.NET Core Razor Pages (Alternative to MVC Used For Small Projects)
+                 1.3 ASP.NET Core Web API (For Creating APIs)
+
+             2 - Blazor
+                 2.1 Blazor Server App (Runs on Server)
+                 2.2 Blazor WebAssembly App (Runs on Client)
+            */
+            #endregion
+
             #endregion
 
         }

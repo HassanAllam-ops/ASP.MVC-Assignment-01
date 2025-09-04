@@ -78,6 +78,16 @@ namespace ASP.MVC_Assignment_01
             */
             #endregion
 
+            #region Hosting Model
+            /*
+               1 - In Proccess Hosting (Recommended)
+                   Internet => ASP.Net Core Model => IISHttpServer => Application Code
+             
+               2 - Out - OF - Process Hosting
+                   Internet => ASP.Net Core Model => Kestrel => Application Code 
+            */
+            #endregion
+
             #endregion
 
         }

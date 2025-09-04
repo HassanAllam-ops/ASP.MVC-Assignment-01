@@ -88,6 +88,21 @@ namespace ASP.MVC_Assignment_01
             */
             #endregion
 
+
+
+            #endregion
+
+            #region Program
+            //// We have two template to create the project : 
+            //// 1 - ASP.Net Core Empty
+            //// 2 - ASP.Net Core Web App (Model - View - Controller)
+
+            //var builder = WebApplication.CreateBuilder(args);
+            //var app = builder.Build();
+
+            //app.MapGet("/", () => "Hello World!");
+
+            //app.Run();
             #endregion
 
         }

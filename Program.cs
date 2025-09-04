@@ -31,6 +31,7 @@ namespace ASP.MVC_Assignment_01
             */
             #endregion
 
+            #region Protocols
             #region HTTP Protocol
             /*
                  1 - HTTP is a protocol used for communication between client and server.
@@ -52,6 +53,21 @@ namespace ASP.MVC_Assignment_01
                  1 - TCP is a protocol used for communication between client and server.
                  2 - TCP is a connection-oriented protocol.
             */
+            #endregion
+            #endregion
+
+            #region URL
+            /*
+                 1 - URL is a uniform resource locator.
+                 2 - URL is used to locate a resource on the internet.
+                 3 - URL is made up of several parts.
+                     3.1 - Protocol
+                     3.2 - Domain Name
+                     3.3 - Port Number
+                     3.4 - Path
+                     3.5 - Query String
+                     3.6 - Fragment
+             */
             #endregion
 
             #endregion

@@ -41,6 +41,12 @@ namespace ASP.MVC_Assignment_01
              */
             #endregion
 
+            #region FTP Frotocol
+            /*
+                 1 - FTP is a protocol used for transferring files between client and server.
+            */
+            #endregion
+
             #endregion
 
         }

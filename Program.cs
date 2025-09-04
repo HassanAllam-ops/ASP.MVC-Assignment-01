@@ -41,9 +41,16 @@ namespace ASP.MVC_Assignment_01
              */
             #endregion
 
-            #region FTP Frotocol
+            #region FTP Protocol
             /*
                  1 - FTP is a protocol used for transferring files between client and server.
+            */
+            #endregion
+
+            #region TCP Protocol
+            /*
+                 1 - TCP is a protocol used for communication between client and server.
+                 2 - TCP is a connection-oriented protocol.
             */
             #endregion
 

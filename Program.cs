@@ -70,6 +70,14 @@ namespace ASP.MVC_Assignment_01
              */
             #endregion
 
+            #region HTTP
+            /*
+            1 - HTTP Masseges: 
+                1.1 : HTTP Request
+                1.2 : HTTP Response 
+            */
+            #endregion
+
             #endregion
 
         }

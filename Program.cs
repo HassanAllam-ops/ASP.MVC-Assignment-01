@@ -1,3 +1,5 @@
+using Microsoft.AspNetCore.Builder;
+
 namespace ASP.MVC_Assignment_01
 {
     public class Program
@@ -97,12 +99,81 @@ namespace ASP.MVC_Assignment_01
             //// 1 - ASP.Net Core Empty
             //// 2 - ASP.Net Core Web App (Model - View - Controller)
 
-            //var builder = WebApplication.CreateBuilder(args);
-            //var app = builder.Build();
+            var builder = WebApplication.CreateBuilder(args);
 
-            //app.MapGet("/", () => "Hello World!");
+            #region ConfigureServices 
+            builder.Services.AddControllersWithViews(); 
+            #endregion
 
-            //app.Run();
+            var app = builder.Build();
+
+            #region Configure
+            if (app.Environment.IsDevelopment())
+            {
+                // use for see the error in the browser
+                app.UseDeveloperExceptionPage();
+            }
+            app.UseRouting();
+            app.UseStaticFiles(); // to access the static files like (css, js, images, etc.)
+
+            app.MapGet("/" , async context =>
+            {
+                await context.Response.WriteAsync("Hello World!");
+            });
+
+            // we can access the controller by using the url : http://localhost:5000/Movies/Index
+
+            //app.MapAreaControllerRoute(
+            //    name: "Default",
+            //    areaName: "Movies", 
+            //    pattern: "{controller=Movies}/{action=Index}/{Id :int?}"
+            //// defaults : new { controller = "Movies", action = "Index" },
+            ////constraints: new { Id = @"\d{2}" } // Id must be a number and two digits
+            //);
+
+            app.MapAreaControllerRoute(
+               name: "Default",
+               areaName: "Home",
+               pattern: "{controller=Home}/{action=Index}/{Id :int?}"
+               );
+
+            //app.MapGet("/Index", () => "Hello Index!");
+
+            #region Segment Variable
+           //app.MapGet("/{name}", async context =>
+           //{
+           //    var Name = context.GetRouteValue("name");
+           //    await context.Response.WriteAsync($"Hello {Name}!");
+           //});
+            #endregion
+
+            #region Segment Mixed
+           //app.MapGet("/X{name}", async context =>
+           //{
+           //    await context.Response.WriteAsync($"Hello {context.Request.RouteValues["name"]}!");
+           //});
+            #endregion
+            #endregion
+
+            #region Modele Binding
+           // is a process that maps data from HTTP requests to action method parameters in ASP.NET Core MVC and Web API.
+           // Modle data can be :
+
+           // 1 - Simple Data (int, string, bool, etc.)
+           // 2 - Complex Data (Classes, Structs, etc.)
+           // 3 - Mixed Data (Combination of Simple and Complex Types)
+           // 4 - Collections Data (Arrays, Lists, etc.)
+
+           // Value Providers : [In Order]
+           // 1 - Form Values (POST request body)
+           // 2 - Route Values (URL segments)
+           // 3 - Query String Parameters (URL query string)
+           // 4 - request Body (for complex types in POST request)
+           // 5 - request Headers
+
+            #endregion
+
+           app.Run();
             #endregion
 
         }
